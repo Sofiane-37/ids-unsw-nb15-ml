@@ -58,7 +58,3 @@ Train officiel nettoyé → 80 % apprentissage / 20 % validation (stratifié) �
 - Sélection de variables par RFE
 - Réglage du seuil de décision
 - Analyse de l'écart validation → test (hypothèse de décalage de distribution, non démontrée)
-
-## Outils utilisés
-
-[À compléter : décrire honnêtement les outils d'assistance utilisés, selon les règles du cours.]
