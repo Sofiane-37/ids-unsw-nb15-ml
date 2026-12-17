@@ -1,0 +1,4 @@
+sttl,Normal train,Normal test,FPR du modèle (Normal test)
+31,0.757,0.451,0.0
+62,0.039,0.112,0.242
+254,0.189,0.407,0.594

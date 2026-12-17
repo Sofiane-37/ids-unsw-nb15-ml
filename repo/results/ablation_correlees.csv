@@ -1,0 +1,5 @@
+variante,jeu,F1,FPR,ROC_AUC
+toutes les variables,validation,0.94,0.0841,0.9874
+toutes les variables,test officiel,0.8932,0.272,0.9811
+sans les 7 variables corrélées,validation,0.9418,0.0794,0.9878
+sans les 7 variables corrélées,test officiel,0.8945,0.2686,0.9815
