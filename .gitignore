@@ -1,0 +1,13 @@
+# Données (trop lourdes, à télécharger séparément)
+data/*.csv
+# Modèles entraînés (régénérés par le notebook 03)
+results/*.joblib
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
