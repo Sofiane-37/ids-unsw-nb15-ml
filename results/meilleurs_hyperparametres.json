@@ -1,0 +1,17 @@
+{
+ "Dummy": {},
+ "Régression logistique": {
+  "C": "10"
+ },
+ "SVM linéaire": {
+  "C": "1"
+ },
+ "Random Forest": {
+  "max_depth": "20",
+  "min_samples_leaf": "1"
+ },
+ "MLP": {
+  "alpha": "0.0001",
+  "hidden_layer_sizes": "(64, 32)"
+ }
+}
