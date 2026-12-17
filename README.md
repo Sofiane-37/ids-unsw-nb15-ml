@@ -43,10 +43,10 @@ Exécuter les notebooks **dans l'ordre** (le 04 relit les modèles écrits par l
 
 1. `notebooks/01_exploration.ipynb` : exploration des données
 2. `notebooks/02_preparation.ipynb` : nettoyage, corrélations, normalisation, encodage
-3. `notebooks/03_modeles.ipynb` : 5 modèles + `GridSearchCV` (environ 3 minutes)
-4. `notebooks/04_ablations_interpretation.ipynb` : vérifications et interprétation (environ 2 minutes)
+3. `notebooks/03_modeles.ipynb` : 5 modèles + `GridSearchCV` 
+4. `notebooks/04_ablations_interpretation.ipynb` : vérifications et interprétation 
 
-Graine aléatoire : 42. Les résultats sont reproductibles : forêt aléatoire F1 = 0,942 (validation), 0,894 (test officiel).
+
 
 ## Protocole
 
